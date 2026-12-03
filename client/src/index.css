@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #dceeff;
+    background-image: radial-gradient(#9ec8f5 1px, transparent 1px);
+    background-size: 20px 20px;
+    color: #0f2544;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fredoka', cursive, sans-serif;
+  }
+
+  .font-sketch {
+    font-family: 'Patrick Hand', cursive, sans-serif;
+  }
+}
+
+/* Comic-book ink card with hard shadow */
+.comic-card {
+  background: #ffffff;
+  border: 2.5px solid #0f2544;
+  border-radius: 18px;
+  box-shadow: 5px 5px 0px #0f2544;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.comic-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #0f2544;
+}
+
+/* Polaroid / Washi-tape card accent */
+.washi-tape {
+  position: relative;
+}
+
+.washi-tape::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  width: 68px;
+  height: 20px;
+  background: rgba(147, 197, 253, 0.85);
+  border: 1.5px dashed #0f2544;
+  transform: rotate(-4deg);
+  z-index: 10;
+}
+
+/* Comic button */
+.comic-btn {
+  border: 2.5px solid #0f2544;
+  box-shadow: 3px 3px 0px #0f2544;
+  transition: all 0.12s ease;
+}
+
+.comic-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #0f2544;
+}
+
+/* Starry night navy header banner */
+.night-sky-banner {
+  background-color: #0b2447;
+  background-image:
+    radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 4px),
+    radial-gradient(#fde047, rgba(253,224,71,.15) 1.5px, transparent 3px);
+  background-size: 140px 140px, 95px 95px;
+  background-position: 0 0, 45px 60px;
+}
