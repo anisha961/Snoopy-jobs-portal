@@ -1,10 +1,11 @@
 import axios from 'axios';
 
+export const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || 'http://localhost:5000';
+
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: `${BACKEND_URL}/api`,
 });
 
-// Automatically attach JWT token to every request
 API.interceptors.request.use((config) => {
   const userInfo = JSON.parse(localStorage.getItem('snoopyUser') || 'null');
   if (userInfo?.token) {
